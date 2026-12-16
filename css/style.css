@@ -1,0 +1,195 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: rgb(199, 185, 209);
+  padding-top: 90px;
+}
+
+/*home page text*/
+
+h1 {
+  font-family: "Manufacturing Consent";
+  color: rgb(134, 97, 172);
+  text-shadow: 2px 3px 1px rgba(0, 0, 0, 0.88);
+  text-align: center;
+}
+
+h2 {
+  font-family: "IM Fell French Canon SC", serif;
+  color: rgb(134, 97, 172);
+  text-shadow: 3px 1px 1px rgba(1, 0, 2, 0.88);
+}
+
+/*about me content*/
+h3 {
+    font-family: "IM Fell French Canon SC", serif;
+    color: rgb(134, 97, 172);
+    text-shadow: 3px 1px 1px rgba(1, 0, 2, 0.88);
+    text-align: left;
+    margin-top: 5px;
+    margin-bottom: 0px;
+}
+
+h4{
+    font-family: "IM Fell French Canon SC", serif;
+    color: rgb(134, 97, 172);
+    text-shadow: 3px 1px 1px rgba(1, 0, 2, 0.88);
+    text-align:center;
+    margin-top: 15px;
+    margin-bottom: 10px;
+}
+
+
+
+
+#home {
+  text-align: center;
+}
+
+.about-box {
+  display: flex;
+  gap: 30px;
+  align-items: center;
+  margin-top: 16px;
+}
+
+/*About me piccc*/
+
+.profile {
+  flex-shrink: 0;
+  width: 200px;
+  height: 200px;
+  border-radius: 10%;
+  object-fit: cover;
+  margin-top: 0px;
+
+}
+
+
+.info {
+  list-style:none;
+  text-align:left;
+  margin-top: 9px;
+}
+
+.edu {
+  list-style:none;
+  text-align:left;
+  margin-top: 9px;
+}
+
+.info li {
+  padding: 1px 0;
+}
+
+p{
+    text-align: justify;
+}
+
+
+
+nav {
+  background-color: rgb(241, 241, 241);
+  padding: 8px 20px;
+  position: fixed;
+  top: 10px;
+  left: 50%;
+  transform: translateX(-50%);
+  border-radius: 30px;
+  box-shadow: 0 2px 2px 2px rgba(0, 0, 0, 0.88);
+  z-index: 10;
+}
+
+nav ul {
+  display: flex;
+  gap: 24px;
+  list-style: none;
+}
+
+nav a {
+  color: black;
+  text-decoration: none;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+section {
+  padding: 60px 10%;
+}
+
+/* Gallery section */
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+  margin-top: 16px;
+}
+
+.gallery img {
+  width: 100%;
+  max-width: none;
+  height: 260px;
+  object-fit: cover;
+  border-radius: 8px;
+  box-shadow: 4px 6px 10px rgba(0, 0, 0, 0.5);
+}
+
+@media (max-width: 600px) {
+  .gallery {
+    grid-template-columns: 1fr;
+  }
+
+}
+footer {
+  text-align: center;
+  padding: 20px;
+  background: rgb(14, 5, 22);
+  color: white;
+}
+
+/*MOVING TEXTTT*/ 
+
+.marquee {
+  overflow: hidden;
+  white-space: nowrap;
+  background: rgb(134, 97, 172);
+  color: white;
+  padding: 8px 0;
+  margin-top: 15px;
+}
+
+.marquee span {
+  display: inline-block;
+  padding-left: 100%;
+  animation: scroll-left 15s linear infinite;
+  
+}
+
+.marquee:hover span {
+  animation-play-state: paused;
+}
+
+@keyframes scroll-left {
+  from { transform: translateX(0); }
+  to   { transform: translateX(-100%); }
+}
+
+/*shadowww*/
+
+.marquee {
+  box-shadow: 6px 7px 1px rgba(0, 0, 0, 0.445);
+}
+
+section img {
+  box-shadow: 4px 6px 10px rgba(0, 0, 0, 0.5);
+}
